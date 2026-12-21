@@ -1,0 +1,24 @@
+# Raw datasets & proprietary project binaries
+*.xlsx
+*.xls
+*.csv
+*.pbix
+*.pbit
+*.jmp
+*.jrp
+*.docx
+*.pdf
+
+# Local notes & environment secrets
+*notes-local-only*
+.env
+.env.*
+
+# OS & editor temp files
+~$*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
